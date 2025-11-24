@@ -1,0 +1,12 @@
+[project]
+name = "gigi-gui-prototype"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "neutralinojs-extension",
+]
+
+[tool.uv.sources]
+neutralinojs-extension = { url = "https://github.com/attakei-lab/neutralinojs-extension-python/releases/download/v0.0.1/neutralinojs_extension-0.0.1-py3-none-any.whl" }

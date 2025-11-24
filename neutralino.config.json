@@ -13,7 +13,14 @@
     "enabled": true,
     "writeToLogFile": true
   },
-  "nativeAllowList": ["app.*", "os.*", "debug.log"],
+  "nativeAllowList": ["app.*", "os.*", "debug.log", "extensions.*"],
+  "enableExtensions": true,
+  "extensions": [
+    {
+      "id": "dev.attakei.gigi.prototype.backend",
+      "command": "uv --directory=extensions run backend.py"
+    }
+  ],
   "modes": {
     "window": {
       "title": "gigi",
