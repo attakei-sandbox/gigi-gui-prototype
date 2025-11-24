@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@neutralinojs/lib": "^6.3.0",
-    "alpinejs": "^3.15.2"
+    "alpinejs": "^3.15.2",
+    "bulma": "^1.0.4"
   }
 }

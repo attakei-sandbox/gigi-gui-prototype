@@ -1,5 +1,6 @@
 import Neutralino from "@neutralinojs/lib";
 import Alpine from "alpinejs";
+import "bulma/css/bulma.css";
 import "./styles.css";
 
 declare global {
