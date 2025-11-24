@@ -1,0 +1,21 @@
+{
+  "name": "gigi-gui-prototype",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.7",
+    "@neutralinojs/neu": "^11.6.0",
+    "@types/alpinejs": "^3.13.11",
+    "@types/bun": "latest",
+    "vite": "^7.2.4",
+    "vite-plugin-neutralino": "^1.0.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@neutralinojs/lib": "^6.3.0",
+    "alpinejs": "^3.15.2"
+  }
+}
